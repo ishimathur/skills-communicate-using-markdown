@@ -10,3 +10,7 @@
 ``` javascript
 var myVar = "Hello, I am a mushroom!";
 ```
+
+- [ ] Turn on GitHub Pages
+- [ ] Outline my portfolio
+- [ ] Introduce myself to the world
